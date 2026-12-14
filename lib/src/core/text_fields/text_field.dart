@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart' as ez;
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:my_utils/my_utils.dart';
 import 'package:vector_graphics/vector_graphics.dart';

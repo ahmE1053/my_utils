@@ -1,5 +1,5 @@
 import 'package:country_flags/country_flags.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'country_picker_placement_enum.dart';
 import 'phone_field_notifier.dart';

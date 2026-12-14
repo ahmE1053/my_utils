@@ -1,6 +1,6 @@
 library my_utils;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'src/core/cached_network_image.dart';
 import 'src/core/text_fields/phone_country_text_field/country_info.dart';

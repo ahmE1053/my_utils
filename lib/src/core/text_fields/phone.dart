@@ -1,5 +1,5 @@
 import 'package:easy_localization/easy_localization.dart' as ez;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import '../consts/app_localization_keys.g.dart';
 import 'text_field.dart';

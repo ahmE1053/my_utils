@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MyUtilAppConsts {
   static final borderRadius24 = BorderRadius.circular(24);

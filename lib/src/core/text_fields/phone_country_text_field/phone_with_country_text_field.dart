@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart'
     show StringTranslateExtension;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../../../../my_utils.dart';

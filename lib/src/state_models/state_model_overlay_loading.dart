@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_utils/my_utils.dart';
 
 class StateModelOverlayLoading<T> extends StatefulWidget {
@@ -84,16 +84,15 @@ class _StateModelOverlayLoadingState<T>
 
   @override
   Widget build(BuildContext context) {
-    return OverlayPortal.targetsRootOverlay(
+    return OverlayPortal(
+      overlayLocation: OverlayChildLocation.rootOverlay,
       controller: overlayController,
       overlayChildBuilder: (context) => PopScope(
         canPop: widget.canPopWhileLoading || !stateModel.isLoading,
         child: Stack(
           fit: StackFit.expand,
           children: [
-            ColoredBox(
-              color: backgroundColor ?? Colors.black26,
-            ),
+            ColoredBox(color: backgroundColor ?? Colors.black26),
             Center(
               child: ListenableBuilder(
                 listenable: stateModel,
@@ -110,7 +109,7 @@ class _StateModelOverlayLoadingState<T>
                       const CircularProgressIndicator();
                 },
               ),
-            )
+            ),
           ],
         ),
       ),
@@ -119,11 +118,14 @@ class _StateModelOverlayLoadingState<T>
           if (stateModel.isError && widget.showError) {
             final rawMessage = stateModel.getErrorMessage;
             return ErrorColumn(
-              text: StateModelOverlayLoading.errorMessageResolver
-                      ?.call(rawMessage) ??
+              text:
+                  StateModelOverlayLoading.errorMessageResolver?.call(
+                    rawMessage,
+                  ) ??
                   rawMessage,
               errorTextColor: widget.errorTextColor,
-              errorTextStyle: widget.errorTextStyle ??
+              errorTextStyle:
+                  widget.errorTextStyle ??
                   StateModelOverlayLoading.globalStateModelErrorTextStyle,
               child: child,
             );
